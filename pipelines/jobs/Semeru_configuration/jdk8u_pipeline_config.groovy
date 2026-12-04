@@ -34,7 +34,7 @@ class Config8 {
                         'openj9'    : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                 ],
                 buildArgs           : [
-                        'openj9'    : '--ssh'
+                        'openj9'    : ''
                 ]
         ],
 
@@ -81,7 +81,7 @@ class Config8 {
                         'dragonwell'  : '--enable-unlimited-crypto --with-jvm-variants=server --with-zlib=system'
                         ],
                 buildArgs           : [
-                        'openj9'    : '--ssh'
+                        'openj9'    : ''
                 ]
         ],
 
@@ -119,7 +119,7 @@ class Config8 {
                         'openj9'    : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                 ],
                 buildArgs           : [
-                        'openj9'    : '--ssh'
+                        'openj9'    : ''
                 ]
         ],
 
@@ -133,7 +133,7 @@ class Config8 {
                 ],
                 buildArgs : [
                         temurin : '--jvm-variant client,server --create-sbom --use-adoptium-devkit vs2022_redist_14.40.33807_10.0.26100.0',
-                        openj9    : '--ssh'
+                        openj9    : ''
                 ],
                 configureArgs      : [
                         'openj9'        : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"',
@@ -198,7 +198,7 @@ class Config8 {
                         'openj9'    : '--disable-ccache --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                 ],
                 buildArgs           : [
-                        'openj9'    : '--ssh'
+                        'openj9'    : ''
                 ]
         ],
 
@@ -241,7 +241,7 @@ class Config8 {
                     ]
                 ],
                 buildArgs           : [
-                        'openj9'    : '--ssh'
+                        'openj9'    : ''
                 ]
         ],
 
@@ -289,7 +289,7 @@ class Config8 {
                         'openj9'      : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                         ],
                 buildArgs           : [
-                        'openj9'    : '--ssh'
+                        'openj9'    : ''
 
                 ]
         ],
@@ -331,7 +331,7 @@ class Config8 {
                     ]
                 ],
                 buildArgs           : [
-                        'openj9'    : '--ssh'
+                        'openj9'    : ''
                 ]
         ]
   ]
