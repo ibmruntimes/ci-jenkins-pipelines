@@ -17,7 +17,7 @@ class Config21 {
                         temurin     : '--enable-dtrace'
                 ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -44,7 +44,7 @@ class Config21 {
                         'openj9'    : '--enable-dtrace --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                         ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -61,7 +61,7 @@ class Config21 {
                         openj9      : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition" --with-jdk-rc-name="IBM Semeru Runtime"'
                 ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -81,7 +81,7 @@ class Config21 {
                         openj9      : '--disable-ccache --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                 ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -101,7 +101,7 @@ class Config21 {
                         openj9      : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                 ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -124,7 +124,7 @@ class Config21 {
                         'openj9'    : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                 ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -144,7 +144,7 @@ class Config21 {
                         ],
                 cleanWorkspaceAfterBuild: true,
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -161,7 +161,7 @@ class Config21 {
                         openj9      : '--enable-dtrace --disable-warnings-as-errors --with-noncompressedrefs --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                 ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 

@@ -11,7 +11,7 @@ class Config17 {
                 test                : false,
                 cleanWorkspaceAfterBuild: true,
                 buildArgs           : [
-                        'openj9'      : '--create-jre-image --ssh'
+                        'openj9'      : '--create-jre-image'
                         ],
                 configureArgs       : '--enable-dtrace --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
         ],
@@ -39,7 +39,7 @@ class Config17 {
                         'openj9'      : '--enable-dtrace --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                         ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -52,7 +52,7 @@ class Config17 {
                 ],
                 cleanWorkspaceAfterBuild: true,
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ],
                 configureArgs: '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition" --with-jdk-rc-name="IBM Semeru Runtime"',
                 test                : false
@@ -70,7 +70,7 @@ class Config17 {
                         temurin: 'sw.os.aix.7_2'
                 ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ],
                 configureArgs : [
                         openj9: '--disable-ccache --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
@@ -91,7 +91,7 @@ class Config17 {
                 dockerCredential : 'ea4b3e98-4334-48d4-8211-98deb8767b55',
                 dockerNode : 'sw.tool.docker',
                 buildArgs           : [
-                        'openj9'      : '--create-jre-image --ssh'
+                        'openj9'      : '--create-jre-image'
                         ],
                 configureArgs       : [
                         'openj9'       : '--enable-dtrace --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
@@ -114,7 +114,7 @@ class Config17 {
                 ],
                 dockerNode         : 'sw.tool.docker',
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ],
                 configureArgs       : [
                         'openj9'      : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
@@ -136,7 +136,7 @@ class Config17 {
                         'openj9'    : '--enable-dtrace  --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                         ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -156,7 +156,7 @@ class Config17 {
                         openj9 : false
                 ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 

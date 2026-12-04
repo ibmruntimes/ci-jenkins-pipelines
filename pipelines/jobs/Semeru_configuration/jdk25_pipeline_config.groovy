@@ -8,7 +8,7 @@ class Config25 {
                 additionalTestLabels: '!sw.os.osx.10_15',
                 test                : false,
                 configureArgs       : '--enable-dtrace --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"',
-                buildArgs           : '--create-jre-image --ssh'
+                buildArgs           : '--create-jre-image'
         ],
 
         x64Linux  : [
@@ -23,7 +23,7 @@ class Config25 {
                 cleanWorkspaceAfterBuild: true,
                 additionalNodeLabels: 'hw.arch.x86 && sw.os.linux',
                 configureArgs       : '--enable-dtrace --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"',
-                buildArgs           : '--create-jre-image --ssh'
+                buildArgs           : '--create-jre-image'
         ],
 
         x64Windows: [
@@ -33,7 +33,7 @@ class Config25 {
                 cleanWorkspaceAfterBuild: true,
                 test                : false,
                 configureArgs       : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition" --with-jdk-rc-name="IBM Semeru Runtime"',
-                buildArgs           : '--create-jre-image --ssh'
+                buildArgs           : '--create-jre-image'
         ],
 
         ppc64Aix    : [
@@ -43,7 +43,7 @@ class Config25 {
                 test                : false,
                 cleanWorkspaceAfterBuild: true,
                 configureArgs       : '--disable-ccache --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"',
-                buildArgs           : '--create-jre-image --ssh'
+                buildArgs           : '--create-jre-image'
         ],
 
         s390xLinux    : [
@@ -57,7 +57,7 @@ class Config25 {
                 dockerCredential : 'ea4b3e98-4334-48d4-8211-98deb8767b55',
                 dockerNode : 'sw.tool.docker',
                 configureArgs       : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"',
-                buildArgs           : '--create-jre-image --ssh'
+                buildArgs           : '--create-jre-image'
         ],
 
         ppc64leLinux    : [
@@ -72,7 +72,7 @@ class Config25 {
                 cleanWorkspaceAfterBuild: true,
                 additionalNodeLabels: 'ci.project.openj9 && hw.arch.ppc64le && sw.os.linux',
                 configureArgs       : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"',
-                buildArgs           : '--create-jre-image --ssh'
+                buildArgs           : '--create-jre-image'
         ],
 
         aarch64Linux    : [
@@ -86,7 +86,7 @@ class Config25 {
                 test                : false,
                 configureArgs       : '--enable-dtrace --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"',
                 cleanWorkspaceAfterBuild : true,
-                buildArgs           : '--create-jre-image --ssh'
+                buildArgs           : '--create-jre-image'
         ],
 
         aarch64Mac: [
@@ -96,7 +96,7 @@ class Config25 {
                 cleanWorkspaceAfterBuild: true,
                 test                : false,
                 configureArgs       : '--enable-dtrace --disable-warnings-as-errors --with-noncompressedrefs --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"',
-                buildArgs           : '--create-jre-image --ssh'
+                buildArgs           : '--create-jre-image'
         ],
 
         x64MacIBM    : [

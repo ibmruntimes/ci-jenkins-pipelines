@@ -8,7 +8,7 @@ class Config27 {
                 additionalTestLabels: '!sw.os.osx.10_15',
                 test                : 'default',
                 configureArgs       : '--enable-dtrace --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"',
-                buildArgs           : '--create-jre-image --ssh',
+                buildArgs           : '--create-jre-image',
                 cleanWorkspaceAfterBuild: true,
                 test                : [
                     weekly : [
@@ -44,7 +44,7 @@ class Config27 {
                 test                : 'default',
                 cleanWorkspaceAfterBuild: true,
                 configureArgs       : '--enable-dtrace --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"',
-                buildArgs           : '--create-jre-image --ssh',
+                buildArgs           : '--create-jre-image',
                 test                : [
                         nightly: [
                                 'sanity.functional',
@@ -121,7 +121,7 @@ class Config27 {
                         'openj9'    : '--enable-dtrace --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                         ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -185,7 +185,7 @@ class Config27 {
                         openj9      : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition" --with-jdk-rc-name="IBM Semeru Runtime"',
                 ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -196,7 +196,7 @@ class Config27 {
                 test                : 'default',
                 cleanWorkspaceAfterBuild: true,
                 configureArgs       : '--disable-ccache --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"',
-                buildArgs           : '--create-jre-image --ssh',
+                buildArgs           : '--create-jre-image',
                 test                : [
                         nightly: [
                                 'sanity.functional',
@@ -257,7 +257,7 @@ class Config27 {
                         openj9      : '--disable-ccache --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                 ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -339,7 +339,7 @@ class Config27 {
                         openj9      : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                 ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -426,7 +426,7 @@ class Config27 {
                         'openj9'    : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                 ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -492,7 +492,7 @@ class Config27 {
                         ],
                 cleanWorkspaceAfterBuild: true,
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 
@@ -508,7 +508,7 @@ class Config27 {
                         openj9      : '--enable-dtrace --disable-warnings-as-errors --with-noncompressedrefs --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                 ],
                 buildArgs           : [
-                        'openj9'    : '--create-jre-image --ssh'
+                        'openj9'    : '--create-jre-image'
                         ]
         ],
 

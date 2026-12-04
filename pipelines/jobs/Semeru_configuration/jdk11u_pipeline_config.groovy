@@ -10,7 +10,7 @@ class Config11 {
                     'openj9'      : '--enable-dtrace=auto  --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
                     ],
             buildArgs           : [
-                    'openj9'    : '--ssh'
+                    'openj9'    : ''
             ]
         ],
 
@@ -35,7 +35,7 @@ class Config11 {
                     'bisheng'     : '--enable-dtrace=auto --with-extra-cflags=-fstack-protector-strong --with-extra-cxxflags=-fstack-protector-strong --with-jvm-variants=server --disable-warnings-as-errors'
             ],
             buildArgs            : [
-                'openj9'      : '--ssh'
+                'openj9'      : ''
             ]
         ],
 
@@ -49,7 +49,7 @@ class Config11 {
             ],
             test                : false,
             buildArgs : [
-                'openj9'    : '--ssh'
+                'openj9'    : ''
             ],
             configureArgs       : [
                     'openj9'      : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition" --with-jdk-rc-name="IBM Semeru Runtime"'
@@ -72,7 +72,7 @@ class Config11 {
                     'openj9'      : '--with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
             ],
             buildArgs           : [
-                    'openj9'    : '--ssh'
+                    'openj9'    : ''
             ]
         ],
 
@@ -89,7 +89,7 @@ class Config11 {
             dockerNode : 'sw.tool.docker',
             configureArgs       : '--enable-dtrace=auto --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"',
             buildArgs           : [
-                    'openj9'    : '--ssh'
+                    'openj9'    : ''
             ]
         ],
 
@@ -111,7 +111,7 @@ class Config11 {
                     'openj9'      : '--enable-dtrace=auto --with-product-name="IBM Semeru Runtime" --with-product-suffix="Open Edition"'
             ],
             buildArgs           : [
-                    'openj9'    : '--ssh'
+                    'openj9'    : ''
             ]
         ],
 
@@ -133,7 +133,7 @@ class Config11 {
                     'bisheng' : '--enable-dtrace=auto --with-extra-cflags=-fstack-protector-strong --with-extra-cxxflags=-fstack-protector-strong --with-jvm-variants=server'
             ],
             buildArgs           : [
-                    'openj9'    : '--ssh'
+                    'openj9'    : ''
                     ]
         ],
 
@@ -158,7 +158,7 @@ class Config11 {
             ],
             buildArgs            : [
                     'hotspot'    : '--create-sbom',
-                    'openj9'     : '--cross-compile --ssh',
+                    'openj9'     : '--cross-compile',
                     'bisheng'    : '--cross-compile --branch risc-v'
             ],
             configureArgs        : [
@@ -194,7 +194,7 @@ class Config11 {
                         openj9 : false
                 ],
                 buildArgs           : [
-                        'openj9'    : '--ssh'
+                        'openj9'    : ''
                         ]
         ],
 
