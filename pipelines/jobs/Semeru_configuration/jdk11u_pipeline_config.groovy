@@ -17,9 +17,9 @@ class Config11 {
         x64Linux  : [
             os                  : 'linux',
             arch                : 'x64',
-            dockerImage         : 'ghcr.io/adoptium/adoptium_build_image:centos7',
-            dockerRegistry      : 'https://ghcr.io/',
-            dockerCredential    : 'f5a0bd2f-093e-41ea-bd6f-875936334a63',
+            dockerImage         : 'runtimes/centos7:git-2.47.2-ghe-ep-x86',
+            dockerRegistry      : 'https://icr.io/',
+            dockerCredential    : 'ea4b3e98-4334-48d4-8211-98deb8767b55',
             dockerFile: [
                     openj9  : 'pipelines/build/dockerFiles/cuda.dockerfile'
             ],
@@ -97,9 +97,9 @@ class Config11 {
             os                  : 'linux',
             arch                : 'ppc64le',
             test                : false,
-            dockerImage         : 'ghcr.io/adoptium/adoptium_build_image:centos7',
-            dockerRegistry      : 'https://ghcr.io/',
-            dockerCredential    : 'f5a0bd2f-093e-41ea-bd6f-875936334a63',
+            dockerImage         : 'runtimes/centos7:git-2.47.2-ghe-ep-ppc64le',
+            dockerRegistry      : 'https://icr.io/',
+            dockerCredential    : 'ea4b3e98-4334-48d4-8211-98deb8767b55',
             additionalNodeLabels: [
                     openj9:  'ci.project.openj9 && hw.arch.ppc64le && sw.os.linux'
             ],
@@ -118,9 +118,9 @@ class Config11 {
         aarch64Linux    : [
             os                  : 'linux',
             arch                : 'aarch64',
-            dockerImage         : 'ghcr.io/adoptium/adoptium_build_image:centos7',
-            dockerRegistry      : 'https://ghcr.io/',
-            dockerCredential    : 'f5a0bd2f-093e-41ea-bd6f-875936334a63',
+            dockerImage         : 'runtimes/centos7:git-2.47.2-ghe-ep-aarch64',
+            dockerRegistry      : 'https://icr.io/',
+            dockerCredential    : 'ea4b3e98-4334-48d4-8211-98deb8767b55',
             dockerNode         : 'sw.tool.docker',
             additionalNodeLabels: [
                     openj9:  'hw.arch.aarch64 && sw.os.linux'
@@ -213,9 +213,9 @@ class Config11 {
         x64LinuxIBM  : [
             os                  : 'linux',
             arch                : 'x64',
-            dockerImage         : 'ghcr.io/adoptium/adoptium_build_image:centos7',
-            dockerRegistry      : 'https://ghcr.io/',
-            dockerCredential    : 'f5a0bd2f-093e-41ea-bd6f-875936334a63',
+            dockerImage         : 'runtimes/centos7:git-2.47.2-ghe-ep-x86',
+            dockerRegistry      : 'https://icr.io/',
+            dockerCredential    : 'ea4b3e98-4334-48d4-8211-98deb8767b55',
             dockerFile: [
                     'openj9'  : 'pipelines/build/dockerFiles/cuda.dockerfile'
             ],
@@ -376,9 +376,9 @@ class Config11 {
         ppc64leLinuxIBM    : [
             os                  : 'linux',
             arch                : 'ppc64le',
-            dockerImage         : 'ghcr.io/adoptium/adoptium_build_image:centos7',
-            dockerRegistry      : 'https://ghcr.io/',
-            dockerCredential    : 'f5a0bd2f-093e-41ea-bd6f-875936334a63',
+            dockerImage         : 'runtimes/centos7/:git-2.47.2-ghe-ep-ppc64le',
+            dockerRegistry      : 'https://icr.io/',
+            dockerCredential    : 'ea4b3e98-4334-48d4-8211-98deb8767b55',
             dockerFile: [
                     openj9  : 'pipelines/build/dockerFiles/cuda.dockerfile'
             ],
@@ -447,9 +447,9 @@ class Config11 {
         aarch64LinuxIBM    : [
             os                  : 'linux',
             arch                : 'aarch64',
-            dockerImage         : 'ghcr.io/adoptium/adoptium_build_image:centos7',
-            dockerRegistry      : 'https://ghcr.io/',
-            dockerCredential    : 'f5a0bd2f-093e-41ea-bd6f-875936334a63',
+            dockerImage         : 'runtimes/centos7:git-2.47.2-ghe-ep-aarch64',
+            dockerRegistry      : 'https://icr.io/',
+            dockerCredential    : 'ea4b3e98-4334-48d4-8211-98deb8767b55',
             dockerNode         : 'sw.tool.docker',
             additionalNodeLabels: [
                     openj9:  'hw.arch.aarch64 && sw.os.linux'
