@@ -93,7 +93,7 @@ class Config21 {
                 additionalNodeLabels: [
                         openj9:  'ci.project.openj9 && hw.arch.s390x'
                 ],
-                dockerImage: 'runtimes/ibm-java-8/s390x-redhat7:gcc14_semeru',
+                dockerImage: 'runtimes/ibm-java-8/s390x-redhat7:gcc14_semeru-git-2.47.2-ghe-ep',
                 dockerRegistry: 'https://icr.io/',
                 dockerCredential : 'ea4b3e98-4334-48d4-8211-98deb8767b55',
                 dockerNode : 'sw.tool.docker',
@@ -335,7 +335,7 @@ class Config21 {
                 additionalNodeLabels: [
                         openj9:  'ci.project.openj9 && hw.arch.s390x'
                 ],
-                dockerImage: 'runtimes/ibm-java-8/s390x-redhat7:gcc14_semeru',
+                dockerImage: 'runtimes/ibm-java-8/s390x-redhat7:gcc14_semeru-git-2.47.2-ghe-ep',
                 dockerRegistry: 'https://icr.io/',
                 dockerCredential : 'ea4b3e98-4334-48d4-8211-98deb8767b55',
                 dockerNode : 'sw.tool.docker',
