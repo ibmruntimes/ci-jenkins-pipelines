@@ -179,7 +179,7 @@ class Config17 {
                         'openj9'      : '--enable-dtrace'
                 ],
                 additionalFileNameTag: 'IBM',
-                buildArgs : '--ssh --disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
+                buildArgs : '--disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
         ],
 
         x64LinuxIBM  : [
@@ -251,7 +251,7 @@ class Config17 {
                         'openj9'      : '--enable-dtrace'
                 ],
                 additionalFileNameTag: 'IBM',
-                buildArgs : '--ssh --disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
+                buildArgs : '--disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
         ],
 
         x64WindowsIBM: [
@@ -261,7 +261,7 @@ class Config17 {
                         openj9:     'ci.project.openj9 && hw.arch.x86 && sw.os.windows'
                 ],
                 buildArgs : [
-                        'openj9' : '--ssh --disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
+                        'openj9' : '--disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
                 ],
                 test                : 'default',
                 configureArgs       : [
@@ -281,7 +281,7 @@ class Config17 {
                         'openj9'      : '--disable-ccache'
                 ],
                 additionalFileNameTag: 'IBM',
-                buildArgs : '--ssh --disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
+                buildArgs : '--disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
         ],
 
         s390xLinuxIBM    : [
@@ -347,7 +347,7 @@ class Config17 {
                 dockerNode : 'sw.tool.docker',
                 configureArgs       : '--enable-dtrace',
                 additionalFileNameTag: 'IBM',
-                buildArgs : '--ssh --disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
+                buildArgs : '--disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
         ],
 
         ppc64leLinuxIBM    : [
@@ -418,7 +418,7 @@ class Config17 {
                         'openj9'      : ''
                 ],
                 additionalFileNameTag: 'IBM',
-                buildArgs : '--ssh --disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
+                buildArgs : '--disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
         ],
 
         aarch64LinuxIBM    : [
@@ -482,7 +482,7 @@ class Config17 {
                 ],
                 additionalFileNameTag: 'IBM',
                 buildArgs : [
-                        'openj9'    : '--ssh --disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
+                        'openj9'    : '--disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
                 ]
         ],
 
@@ -502,7 +502,7 @@ class Config17 {
                 ],
                 additionalFileNameTag: 'IBM',
                 buildArgs : [
-                        'openj9'    : '--ssh --disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
+                        'openj9'    : '--disable-adopt-branch-safety -r https://github.ibm.com/runtimes/openj9-openjdk-jdk17 -b ibm_sdk --create-jre-image'
                 ]
         ]
   ]
